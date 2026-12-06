@@ -33,64 +33,98 @@ if (preg_match('/github\.com[:\\/]([^\\/]+)\\/([^\\/]+?)(?:\\.git)?$/', $gitRemo
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>nr_saml_auth - DDEV Development Environment</title>
+    <link rel="icon" href="lufox_kopf_blau-favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Raleway:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
     <style>
+        /* Lufox tokens, light surface */
         :root {
-            --nr-turquoise: #2F99A4;
-            --nr-turquoise-dark: #267a83;
-            --nr-orange: #FF4D00;
-            --nr-anthracite: #585961;
-            --nr-grey: #CCCDCC;
-            --nr-white: #FFFFFF;
+            --lx-surface-100: #F5F3EE;
+            --lx-surface-000: #FFFFFF;
+            --lx-surface-inverse: #15171C;
+            --lx-ink: #15171C;
+            --lx-ink-muted: #3D4048;
+            --lx-ink-subtle: #5F626A;
+            --lx-line: #15171C1F;
+            --lx-brand-blue: #2563EB;
+            --lx-brand-blue-light: #60A5FA;
+            --lx-on-blue: #FFFFFF;
+            --lx-focus-ring: #2563EB;
+            --lx-ring-hover: inset 0 0 0 1.5px #15171C;
+            --lx-font-display: Manrope, "Helvetica Neue", Arial, sans-serif;
+            --lx-font-text: "IBM Plex Sans", system-ui, sans-serif;
+            --lx-font-mono: "IBM Plex Mono", ui-monospace, monospace;
+            --lx-radius-sm: 4px;
+            /* fixed values of the dark surface (commands box, footer) */
+            --lx-dark-ink: #F5F3EE;
+            --lx-dark-ink-subtle: #9A9DA4;
+            --lx-dark-surface-000: #1F2228;
+        }
+        /* Lufox tokens, dark surface */
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --lx-surface-100: #15171C;
+                --lx-surface-000: #1F2228;
+                --lx-surface-inverse: #1F2228;
+                --lx-ink: #F5F3EE;
+                --lx-ink-muted: #C5C7CC;
+                --lx-ink-subtle: #9A9DA4;
+                --lx-line: #F5F3EE1F;
+                --lx-focus-ring: #60A5FA;
+                --lx-ring-hover: inset 0 0 0 1.5px #F5F3EE;
+            }
         }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
-            font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-            background: var(--nr-white);
+            font-family: var(--lx-font-text);
+            font-size: 16px;
+            background: var(--lx-surface-100);
             min-height: 100vh;
-            color: var(--nr-anthracite);
-            padding: 2rem;
-            line-height: 1.6;
-        }
-        .container { max-width: 900px; margin: 0 auto; }
-
-        /* Header with Netresearch branding */
-        .header {
             display: flex;
-            align-items: center;
-            gap: 1rem;
+            flex-direction: column;
+            color: var(--lx-ink);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+        .container { width: 100%; max-width: 900px; margin: 0 auto; padding: 2rem; flex: 1; }
+        a:focus-visible { outline: 2px solid var(--lx-focus-ring); outline-offset: 3px; border-radius: 2px; }
+
+        /* Header with Lufox branding */
+        .header {
             margin-bottom: 1.5rem;
             padding-bottom: 1.5rem;
-            border-bottom: 2px solid var(--nr-turquoise);
+            border-bottom: 1px solid var(--lx-line);
         }
         .logo {
-            width: 48px;
-            height: 48px;
-            flex-shrink: 0;
+            display: block;
+            height: 32px;
+            margin-bottom: 1.5rem;
         }
-        .logo svg {
-            width: 100%;
+        .logo img {
             height: 100%;
+            width: auto;
+            display: block;
         }
         h1 {
-            font-family: 'Raleway', sans-serif;
-            font-size: 2rem;
-            font-weight: 700;
-            color: var(--nr-turquoise);
+            font-family: var(--lx-font-display);
+            font-size: clamp(32px, 4.6vw, 48px);
+            line-height: 1.12;
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            color: var(--lx-ink);
         }
         .subtitle {
-            color: var(--nr-anthracite);
-            font-size: 1rem;
+            color: var(--lx-ink-muted);
+            font-size: 18px;
             margin-top: 0.25rem;
         }
 
         /* Git info banner */
         .git-info {
-            background: linear-gradient(135deg, var(--nr-turquoise) 0%, var(--nr-turquoise-dark) 100%);
-            color: var(--nr-white);
-            border-radius: 8px;
+            background: var(--lx-brand-blue);
+            color: var(--lx-on-blue);
+            border-radius: var(--lx-radius-sm);
             padding: 1rem 1.5rem;
             margin-bottom: 1.5rem;
             display: flex;
@@ -104,47 +138,47 @@ if (preg_match('/github\.com[:\\/]([^\\/]+)\\/([^\\/]+?)(?:\\.git)?$/', $gitRemo
             gap: 0.5rem;
         }
         .git-info-label {
-            font-size: 0.75rem;
-            text-transform: uppercase;
-            opacity: 0.8;
+            font-size: 16px;
+            font-weight: 500;
         }
         .git-info-value {
-            font-family: 'Raleway', monospace;
-            font-weight: 600;
+            font-family: var(--lx-font-mono);
+            font-weight: 500;
         }
         .git-info a {
-            color: var(--nr-white);
-            text-decoration: none;
-            border-bottom: 1px solid rgba(255,255,255,0.5);
+            color: var(--lx-on-blue);
+            text-decoration: underline;
+            text-underline-offset: 3px;
         }
         .git-info a:hover {
-            border-bottom-color: var(--nr-white);
+            text-decoration-thickness: 2px;
+        }
+        .git-info a:focus-visible {
+            outline-color: var(--lx-on-blue);
         }
 
         /* Credentials box */
         .credentials-box {
-            background: #f8f9fa;
-            border-left: 4px solid var(--nr-turquoise);
-            border-radius: 0 8px 8px 0;
+            background: var(--lx-surface-000);
+            border-left: 4px solid var(--lx-brand-blue);
+            border-radius: var(--lx-radius-sm);
             padding: 1rem 1.5rem;
             margin-bottom: 1.5rem;
         }
         .credentials-box h3 {
-            font-family: 'Raleway', sans-serif;
-            font-weight: 600;
-            color: var(--nr-turquoise);
+            font-family: var(--lx-font-display);
+            font-weight: 700;
+            color: var(--lx-ink);
             margin-bottom: 0.5rem;
-            font-size: 0.9rem;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
+            font-size: 20px;
+            letter-spacing: -0.005em;
         }
         .credentials-box code {
-            background: var(--nr-white);
-            border: 1px solid var(--nr-grey);
+            background: var(--lx-surface-100);
             padding: 0.2rem 0.5rem;
-            border-radius: 4px;
-            font-family: 'Monaco', 'Consolas', monospace;
-            font-size: 0.9rem;
+            border-radius: var(--lx-radius-sm);
+            font-family: var(--lx-font-mono);
+            font-size: 16px;
         }
 
         /* Grid layout */
@@ -157,118 +191,130 @@ if (preg_match('/github\.com[:\\/]([^\\/]+)\\/([^\\/]+?)(?:\\.git)?$/', $gitRemo
 
         /* Cards */
         .card {
-            background: var(--nr-white);
-            border: 1px solid var(--nr-grey);
-            border-radius: 8px;
+            background: var(--lx-surface-000);
+            border-radius: var(--lx-radius-sm);
             padding: 1.5rem;
-            transition: transform 0.2s, box-shadow 0.2s;
+            transition: box-shadow 0.2s;
         }
         .card:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 24px rgba(47, 153, 164, 0.15);
+            box-shadow: var(--lx-ring-hover);
         }
         .card h2 {
-            font-family: 'Raleway', sans-serif;
-            font-size: 1.1rem;
-            font-weight: 600;
+            font-family: var(--lx-font-display);
+            font-size: clamp(22px, 2vw, 28px);
+            line-height: 1.2;
+            font-weight: 700;
+            letter-spacing: -0.015em;
             margin-bottom: 1rem;
-            color: var(--nr-anthracite);
+            color: var(--lx-ink);
             display: flex;
             align-items: center;
             gap: 0.5rem;
         }
         .card a {
             display: block;
-            color: var(--nr-turquoise);
+            color: var(--lx-ink);
+            font-weight: 600;
             text-decoration: none;
             padding: 0.5rem 0;
-            border-bottom: 1px solid var(--nr-grey);
+            border-bottom: 1px solid var(--lx-line);
             transition: color 0.2s;
         }
         .card a:last-child { border-bottom: none; }
-        .card a:hover { color: var(--nr-orange); }
+        .card a:hover { color: var(--lx-focus-ring); }
         .card a span {
-            color: var(--nr-anthracite);
-            font-size: 0.85rem;
-            opacity: 0.7;
+            color: var(--lx-ink-subtle);
+            font-weight: 400;
+            font-size: 16px;
         }
 
         /* Badge */
         .badge {
             display: inline-block;
-            background: var(--nr-orange);
-            color: var(--nr-white);
+            background: var(--lx-brand-blue);
+            color: var(--lx-on-blue);
             padding: 0.15rem 0.5rem;
-            border-radius: 4px;
-            font-size: 0.7rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
+            border-radius: var(--lx-radius-sm);
+            font-family: var(--lx-font-text);
+            font-size: 16px;
+            line-height: 1.25;
+            font-weight: 500;
+            letter-spacing: 0;
         }
 
         /* Commands box */
         .commands-box {
-            background: var(--nr-anthracite);
-            color: var(--nr-white);
-            border-radius: 8px;
+            background: var(--lx-surface-inverse);
+            color: var(--lx-dark-ink);
+            border-radius: var(--lx-radius-sm);
             padding: 1.5rem;
         }
         .commands-box h3 {
-            font-family: 'Raleway', sans-serif;
-            font-weight: 600;
+            font-family: var(--lx-font-display);
+            font-weight: 700;
             margin-bottom: 1rem;
-            font-size: 0.9rem;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
+            font-size: 20px;
+            letter-spacing: -0.005em;
         }
         .commands-box code {
-            background: rgba(255,255,255,0.1);
+            background: rgba(245, 243, 238, 0.1);
             padding: 0.2rem 0.5rem;
-            border-radius: 4px;
-            font-family: 'Monaco', 'Consolas', monospace;
-            font-size: 0.85rem;
-            color: var(--nr-turquoise);
+            border-radius: var(--lx-radius-sm);
+            font-family: var(--lx-font-mono);
+            font-size: 16px;
+            color: var(--lx-brand-blue-light);
         }
         .commands-box p {
             line-height: 2;
         }
 
-        /* Footer */
+        /* Footer on the dark surface */
         .footer {
-            margin-top: 2rem;
-            padding-top: 1rem;
-            border-top: 1px solid var(--nr-grey);
-            text-align: center;
-            font-size: 0.85rem;
-            color: var(--nr-anthracite);
-            opacity: 0.7;
+            background: #15171C;
+            color: var(--lx-dark-ink-subtle);
+            padding: 2rem;
+            font-size: 16px;
         }
+        .footer-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        .footer-logo { height: 24px; width: auto; display: block; }
+        .footer nav { display: flex; gap: 1.5rem; flex-wrap: wrap; align-items: center; }
         .footer a {
-            color: var(--nr-turquoise);
+            color: var(--lx-dark-ink-subtle);
             text-decoration: none;
         }
         .footer a:hover {
-            color: var(--nr-orange);
+            color: var(--lx-brand-blue-light);
+        }
+        .footer a:focus-visible {
+            outline-color: var(--lx-brand-blue-light);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .card, .card a { transition: none; }
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <div class="header">
-            <div class="logo">
-                <svg viewBox="-75 -75 440 440" xmlns="http://www.w3.org/2000/svg">
-                    <title>Lufox Digital GmbH</title>
-                    <g>
-                        <path fill="#2999a4" d="M209.6,0V31.62h32.77a26.38,26.38,0,0,1,26.44,26.43V242a26.38,26.38,0,0,1-26.44,26.44H209.6V300h47.93a42.77,42.77,0,0,0,42.86-42.86V42.89A42.76,42.76,0,0,0,257.53,0ZM43.25,0A42.76,42.76,0,0,0,.39,42.89V257.18A42.76,42.76,0,0,0,43.25,300H91.18V268.46H58.4A26.38,26.38,0,0,1,32,242v-184A26.37,26.37,0,0,1,58.4,31.62H91.18V0Z" transform="translate(-0.39 -0.04)"/>
-                        <path fill="#595a62" d="M221.44,120.41c0-34.48-13.94-57.82-48.93-57.82-26.62,0-48.54,7.74-64.17,26.56l-.7-22.06-28.31.06V232.94h31.59V124.69c7.14-18.38,32.14-34.8,53-34.5,27.38.4,25.2,26.24,26,45.81v96.94h31.58" transform="translate(-0.39 -0.04)"/>
-                    </g>
-                </svg>
-            </div>
+        <header class="header">
+            <picture class="logo">
+                <source srcset="lufox_horizontal_blau-weiss.svg" media="(prefers-color-scheme: dark)">
+                <img src="lufox_horizontal_schwarz-blau.svg" alt="Lufox Digital GmbH" width="128" height="32">
+            </picture>
             <div>
                 <h1>nr_saml_auth</h1>
                 <p class="subtitle">TYPO3 SAML Authentication Extension</p>
             </div>
-        </div>
+        </header>
 
         <div class="git-info">
             <div class="git-info-item">
@@ -350,9 +396,17 @@ if (preg_match('/github\.com[:\\/]([^\\/]+)\\/([^\\/]+?)(?:\\.git)?$/', $gitRemo
             </p>
         </div>
 
-        <div class="footer">
-            <a href="https://www.lufox.de/" target="_blank">Lufox Digital GmbH</a>
-        </div>
     </div>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <img class="footer-logo" src="lufox_horizontal_blau-weiss.svg" alt="Lufox" width="96" height="24">
+            <nav aria-label="Legal">
+                <span>&copy; <?= date('Y') ?> <a href="https://www.lufox.de/" target="_blank">Lufox Digital GmbH</a></span>
+                <a href="https://www.lufox.de/impressum/" target="_blank">Impressum</a>
+                <a href="https://www.lufox.de/datenschutz/" target="_blank">Datenschutz</a>
+            </nav>
+        </div>
+    </footer>
 </body>
 </html>
