@@ -1,1 +1,0 @@
-- `Resources/Public/Icons/Module.svg` uses the Lufox blue `#2563EB` instead of the teal `#339999` and `#2999A3`. No module or icon registration of this extension uses that file; the registered module and extension icon is `Extension.svg`.

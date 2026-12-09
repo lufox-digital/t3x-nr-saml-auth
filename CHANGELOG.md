@@ -9,6 +9,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [13.1.1] - 2026-12-09
+
+### Changed
+
+- References to reusable workflows, container images, Renovate presets and the GitHub API name the renamed organisation `lufox-digital`.
+- `Resources/Public/Icons/Module.svg` uses the Lufox blue `#2563EB` instead of the teal `#339999` and `#2999A3`. No module or icon registration of this extension uses that file; the registered module and extension icon is `Extension.svg`.
+- The extension icon is the Lufox head in white on the blue Lufox tile, and its title names the extension and Lufox Digital GmbH. It replaces the Netresearch logo.
+- The DDEV landing page uses the Lufox design: Lufox logo, colours and fonts, and a footer with Lufox Digital GmbH, Impressum and Datenschutz.
+- The copyright lines in the file headers of test fixtures name Lufox Digital GmbH.
+- `Build/Scripts/verify-harness.sh` is re-synced with `verify-harness.sh` from agent-harness-skill v1.11.2. The CaptainHook check reads `composer.json` as JSON and counts a permitted `captainhook/hook-installer` unless `composer.lock` or the installed-package list lacks it, the platform comes from the origin remote's host, and the shipped-checkpoint check finds the runner in GitLab `include: local` files and `.gitea/workflows` but not in comments.
+- `Build/Scripts/verify-harness.sh` is re-synced with the agent-harness skill's current `verify-harness.sh`. Level 3 now also reports a missing `.harness/checkpoints.yml` (a warning) and counts an enabled `captainhook/hook-installer` plugin as git-hook auto-setup.
+- The extension metadata names Lufox Digital GmbH: `author_company` in `ext_emconf.php` is Lufox Digital GmbH, the author e-mail addresses in `ext_emconf.php` and `composer.json` use `lufox.de`, the Composer `homepage` is https://www.lufox.de/, and the `support` links in `composer.json` point to the `lufox-digital` organisation on GitHub.
+
 ## [13.1.0] - 2026-11-26
 
 ### Security

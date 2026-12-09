@@ -10,7 +10,7 @@
     max-menu-depth="3"
 >
     <project title="SAML Frontend Authentication"
-             version="13.1.0"
+             version="13.1.1"
              copyright="since 2020 by Lufox Digital GmbH"/>
 
     <extension class="\T3Docs\Typo3DocsTheme\DependencyInjection\Typo3DocsThemeExtension"

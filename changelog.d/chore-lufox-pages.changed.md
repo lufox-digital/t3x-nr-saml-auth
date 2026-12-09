@@ -1,1 +1,0 @@
-- The DDEV landing page uses the Lufox design: Lufox logo, colours and fonts, and a footer with Lufox Digital GmbH, Impressum and Datenschutz.
