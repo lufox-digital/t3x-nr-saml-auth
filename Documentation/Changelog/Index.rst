@@ -11,6 +11,23 @@ Changelog
 
 All notable changes to this project are documented here.
 
+Version 13.1.1
+==============
+
+Released: 2026-12-09
+
+Changed
+-------
+
+*  The extension metadata names Lufox Digital GmbH: ``author_company`` in
+   ``ext_emconf.php``, the author e-mail addresses in ``ext_emconf.php`` and
+   ``composer.json``, the Composer ``homepage`` and the ``support`` links,
+   which point to the ``lufox-digital`` organisation on GitHub.
+*  The extension icon is the Lufox head in white on the blue Lufox tile; it
+   replaces the Netresearch logo.
+*  ``Resources/Public/Icons/Module.svg`` uses the Lufox blue ``#2563EB``. No
+   module or icon registration of this extension uses that file.
+
 Version 13.1.0
 ==============
 
