@@ -33,6 +33,7 @@ jobs:
       # TYPO3 13.4 and 14.3 both require php ^8.2, so every cell of the
       # matrix runs. The non-matrixed CGL and Rector jobs run on the first
       # entry, the support floor.
+      runner-pin-test-php: "8.4"
       php-versions: '["8.2","8.3","8.4","8.5","8.6"]'
       typo3-versions: '["^13.4","^14.3"]'
       run-functional-tests: true
