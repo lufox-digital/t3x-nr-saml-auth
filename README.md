@@ -128,6 +128,8 @@ What the extension protects and what it does not, its trust boundaries and the c
 
 GPL-2.0-or-later. See [LICENSE](LICENSE) for details.
 
+The Lufox icon at `Resources/Public/Icons/Extension.svg` is distributed under the license of the extension, GPL-2.0-or-later. Lufox and its logo are trademarks of Lufox Digital GmbH; the license grants no trademark rights.
+
 ## Support
 
 For issues and feature requests, please use the [GitHub issue tracker](https://github.com/lufox-digital/t3x-nr-saml-auth/issues).
