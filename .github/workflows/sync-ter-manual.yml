@@ -1,0 +1,18 @@
+name: Sync TER manual link
+
+# Started by hand: sets the "External manual" field of the TER listing.
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  sync:
+    uses: lufox-digital/typo3-ci-workflows/.github/workflows/sync-ter-manual.yml@main
+    permissions:
+      contents: read
+    with:
+      extension-key: nr_saml_auth
+      manual-url: https://github.com/lufox-digital/t3x-nr-saml-auth/
+    secrets:
+      TYPO3_TER_ACCESS_TOKEN: ${{ secrets.TYPO3_TER_ACCESS_TOKEN }}
