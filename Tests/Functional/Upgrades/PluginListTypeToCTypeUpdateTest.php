@@ -18,7 +18,7 @@ use TYPO3\TestingFramework\Core\Functional\FunctionalTestCase;
 
 final class PluginListTypeToCTypeUpdateTest extends FunctionalTestCase
 {
-    private const PLUGIN_SIGNATURE = 'nrsamlauth_authentication';
+    private const string PLUGIN_SIGNATURE = 'nrsamlauth_authentication';
 
     protected array $coreExtensionsToLoad = ['install'];
 

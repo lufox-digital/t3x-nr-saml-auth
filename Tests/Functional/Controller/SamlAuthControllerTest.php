@@ -28,9 +28,9 @@ use TYPO3\TestingFramework\Core\Functional\FunctionalTestCase;
  */
 final class SamlAuthControllerTest extends FunctionalTestCase
 {
-    private const MODULE = 'tools_nrsamlauth';
+    private const string MODULE = 'tools_nrsamlauth';
 
-    private const SP_ENTITY_ID = 'https://sp.example.com/saml/metadata';
+    private const string SP_ENTITY_ID = 'https://sp.example.com/saml/metadata';
 
     protected array $testExtensionsToLoad = ['netresearch/nr-saml-auth'];
 

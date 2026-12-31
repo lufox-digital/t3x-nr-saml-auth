@@ -19,7 +19,7 @@ Version 13.x supports TYPO3 13.4 LTS and 14.3 LTS.
 Requirements Changes
 --------------------
 
-*  **PHP 8.2+ required**: PHP 8.1 is no longer supported
+*  **PHP 8.3+ required**: onelogin/php-saml 4.7 needs it
 *  **TYPO3 13.4+ required**: TYPO3 12.4 is no longer supported; version 12.x
    stays available for it
 
@@ -48,7 +48,7 @@ Migration Steps
 Version 12.x does not install on TYPO3 14.3, so a site on TYPO3 12.4 moves
 through TYPO3 13.4:
 
-1.  **Update PHP**: Ensure PHP 8.2 or higher is installed
+1.  **Update PHP**: Ensure PHP 8.3 or higher is installed
 2.  **Update TYPO3 to 13.4 LTS**, still with extension 12.x, which supports
     TYPO3 13.4
 3.  **Update Extension**: Run ``composer require netresearch/nr-saml-auth:^13.0``

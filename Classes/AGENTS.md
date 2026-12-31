@@ -22,7 +22,7 @@ Core PHP classes for SAML 2.0 SSO authentication in TYPO3. Uses `onelogin/php-sa
 composer install
 ```
 
-**Requirements:** PHP 8.2+, TYPO3 13.4 or 14.3
+**Requirements:** PHP 8.3+, TYPO3 13.4 or 14.3
 
 ## Build & tests
 

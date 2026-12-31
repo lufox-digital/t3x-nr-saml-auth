@@ -84,7 +84,7 @@ The deep link middleware redirects to a RelayState only if it is a path on the s
 
 ## Dependencies
 
-This extension uses [onelogin/php-saml](https://github.com/onelogin/php-saml) v4.x. Security updates are tracked via Renovate and applied promptly.
+This extension uses [onelogin/php-saml](https://github.com/onelogin/php-saml) 4.7 or later. Security updates are tracked via Renovate and applied promptly.
 
 ## Changelog
 

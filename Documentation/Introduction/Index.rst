@@ -37,8 +37,8 @@ Requirements
     ..  group-tab:: Version 13.x
 
         *  TYPO3 13.4 LTS or 14.3 LTS
-        *  PHP 8.2 - 8.6
-        *  onelogin/php-saml 4.6+
+        *  PHP 8.3 - 8.6
+        *  onelogin/php-saml 4.7+
 
     ..  group-tab:: Version 12.x
 

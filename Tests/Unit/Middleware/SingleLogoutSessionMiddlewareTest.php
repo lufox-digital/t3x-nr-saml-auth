@@ -36,7 +36,7 @@ use WeakMap;
  */
 final class SingleLogoutSessionMiddlewareTest extends UnitTestCase
 {
-    private const SAML_RESPONSE = ['SAMLResponse' => 'response'];
+    private const array SAML_RESPONSE = ['SAMLResponse' => 'response'];
 
     protected function tearDown(): void
     {

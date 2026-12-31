@@ -20,7 +20,7 @@ use TYPO3\CMS\Frontend\Authentication\FrontendUserAuthentication;
  */
 class SamlSession implements SingletonInterface
 {
-    private const KEY_NAME = 'NrSamlAuth';
+    private const string KEY_NAME = 'NrSamlAuth';
 
     private ?AbstractUserAuthentication $user = null;
 

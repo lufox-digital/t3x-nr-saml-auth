@@ -427,7 +427,7 @@ final class SamlService implements SingletonInterface
         $this->settings['saml']['sp']['entityId']                            = $settingsModel->getSpEntityId();
         $this->settings['saml']['sp']['assertionConsumerService']['url']     = $settingsModel->getSpCustomerServiceUrl();
         $this->settings['saml']['sp']['assertionConsumerService']['binding'] = $settingsModel->getSpCustomerServiceBinding();
-        $nameIdFormat                                                        = constant(Constants::class . '::' . $settingsModel->getSpNameIdFormat());
+        $nameIdFormat                                                        = Constants::{$settingsModel->getSpNameIdFormat()};
         $this->settings['saml']['sp']['NameIDFormat']                        = is_string($nameIdFormat) ? $nameIdFormat : '';
         $this->settings['saml']['sp']['x509cert']                            = $settingsModel->getSpCert();
         $this->settings['saml']['sp']['privateKey']                          = $settingsModel->getSpKey();

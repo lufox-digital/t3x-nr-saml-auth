@@ -44,24 +44,24 @@ final readonly class AuthnRequestCookie
     /**
      * Name of the cookie over plain HTTP.
      */
-    public const NAME = 'nr_saml_auth_request';
+    public const string NAME = 'nr_saml_auth_request';
 
     /**
      * Name of the cookie over HTTPS.
      */
-    public const NAME_HTTPS = '__Host-' . self::NAME;
+    public const string NAME_HTTPS = '__Host-' . self::NAME;
 
     /**
      * Seconds a started login stays valid.
      */
-    public const LIFETIME = 600;
+    public const int LIFETIME = 600;
 
     /**
      * Logins started at the same time in one browser; older ones are dropped.
      */
-    public const MAX_PENDING = 5;
+    public const int MAX_PENDING = 5;
 
-    private const HMAC_SECRET = 'nr_saml_auth_authn_request';
+    private const string HMAC_SECRET = 'nr_saml_auth_authn_request';
 
     /**
      * @param int|null $now Current time, null for time(); tests set it

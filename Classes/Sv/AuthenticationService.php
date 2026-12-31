@@ -48,13 +48,13 @@ class AuthenticationService extends Typo3AuthService
      * Users are looked up and created in this table; the service is
      * registered for getUserFE only.
      */
-    private const USER_TABLE = 'fe_users';
+    private const string USER_TABLE = 'fe_users';
 
     /**
      * Table that records the assertions which logged a user in, so that each
      * assertion is accepted once (ext_tables.sql).
      */
-    private const ASSERTION_TABLE = 'tx_nrsamlauth_assertion';
+    private const string ASSERTION_TABLE = 'tx_nrsamlauth_assertion';
 
     protected ?Response $samlResponse = null;
 

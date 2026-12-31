@@ -39,29 +39,29 @@ use TYPO3\TestingFramework\Core\Functional\FunctionalTestCase;
  */
 final class SamlLoginTest extends FunctionalTestCase
 {
-    private const SP_ENTITY_ID = 'https://sp.example.com/';
+    private const string SP_ENTITY_ID = 'https://sp.example.com/';
 
-    private const ACS_URL = 'https://sp.example.com/?logintype=login';
+    private const string ACS_URL = 'https://sp.example.com/?logintype=login';
 
-    private const IDP_ENTITY_ID = 'https://idp.example.com';
+    private const string IDP_ENTITY_ID = 'https://idp.example.com';
 
-    private const IDP_LOGOUT_URL = 'https://idp.example.com/slo';
+    private const string IDP_LOGOUT_URL = 'https://idp.example.com/slo';
 
-    private const NAMEID_EMAIL = 'urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress';
+    private const string NAMEID_EMAIL = 'urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress';
 
-    private const NAME_ID = 'jdoe@idp.example.com';
+    private const string NAME_ID = 'jdoe@idp.example.com';
 
-    private const XPATH_SESSION_INDEX = '/samlp:LogoutRequest/samlp:SessionIndex';
+    private const string XPATH_SESSION_INDEX = '/samlp:LogoutRequest/samlp:SessionIndex';
 
-    private const XPATH_NAME_ID = '/samlp:LogoutRequest/saml:NameID';
+    private const string XPATH_NAME_ID = '/samlp:LogoutRequest/saml:NameID';
 
-    private const SAML_USERS_PID = 10;
+    private const int SAML_USERS_PID = 10;
 
     /**
      * The Assertion Consumer Service URL is HTTPS, so the cookie carries the
      * prefix __Host-.
      */
-    private const REQUEST_COOKIE = '__Host-nr_saml_auth_request';
+    private const string REQUEST_COOKIE = '__Host-nr_saml_auth_request';
 
     protected array $testExtensionsToLoad = ['netresearch/nr-saml-auth'];
 

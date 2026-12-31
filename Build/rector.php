@@ -16,10 +16,10 @@ return static function (RectorConfig $rectorConfig) use ($configure): void {
     // Shared org config: paths (Classes, Configuration, Resources, Tests,
     // ext_*.php), the ext_emconf.php skip, the code-quality sets and the
     // TYPO3 13 level set for the lowest TYPO3 version composer.json allows,
-    // and the PHP 8.2 level set for the lowest PHP version (php ^8.2).
+    // and the PHP 8.3 level set for the lowest PHP version (php ^8.3).
     $configure($rectorConfig, __DIR__ . '/..', [
         'tests' => true,
-        'php'   => '8.2',
+        'php'   => '8.3',
         'typo3' => 13,
     ]);
 

@@ -8,7 +8,7 @@
 
 ## Project
 
-TYPO3 extension for SAML 2.0 Single Sign-On authentication (extension key `nr_saml_auth`, version: see `ext_emconf.php`). Supports TYPO3 13.4/14.3 LTS with PHP 8.2+ (TYPO3 12.4 is maintained on the `TYPO3_12` branch). Component map: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md); execution plans: [`docs/exec-plans/`](docs/exec-plans/README.md).
+TYPO3 extension for SAML 2.0 Single Sign-On authentication (extension key `nr_saml_auth`, version: see `ext_emconf.php`). Supports TYPO3 13.4/14.3 LTS with PHP 8.3+ (TYPO3 12.4 is maintained on the `TYPO3_12` branch). Component map: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md); execution plans: [`docs/exec-plans/`](docs/exec-plans/README.md).
 
 ## Global rules
 

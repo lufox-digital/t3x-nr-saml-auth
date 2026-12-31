@@ -1,0 +1,1 @@
+- Support for PHP 8.2, because `onelogin/php-saml` 4.7 requires PHP 8.3. The PHP project ends the security support of PHP 8.2 on 2026-12-31. Update PHP first, then the extension.
