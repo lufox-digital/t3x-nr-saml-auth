@@ -6,7 +6,8 @@
 
 | Version | Supported                                       |
 |---------|-------------------------------------------------|
-| 12.x    | :white_check_mark: (`main`, not yet released)   |
+| 13.x    | :white_check_mark: (branch `main`)              |
+| 12.x    | :white_check_mark: (branch `TYPO3_12`)          |
 | 10.0.x  | Security fixes only (branch `TYPO3_10`)         |
 
 ## Reporting a Vulnerability

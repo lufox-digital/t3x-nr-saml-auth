@@ -108,7 +108,7 @@
             "web-dir": ".Build/public"
         },
         "branch-alias": {
-            "dev-main": "13.1.x-dev"
+            "dev-main": "13.2.x-dev"
         }
     }
 }

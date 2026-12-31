@@ -9,6 +9,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [13.2.0] - 2026-12-31
+
+### Changed
+
+- Keep PHP 8.3 and 8.4 in the `ci` test matrix for isolated Renovate updates to harden-runner in checks.yml. Other changes keep the full matrix.
+
+### Removed
+
+- Support for PHP 8.2, because `onelogin/php-saml` 4.7 requires PHP 8.3. The PHP project ends the security support of PHP 8.2 on 2026-12-31. Update PHP first, then run `composer update netresearch/nr-saml-auth -W`. Without `-W` Composer does not touch the locked `onelogin/php-saml` 4.6, so the installed version of the extension stays and Composer reports no error.
+
+### Security
+
+- The extension requires `onelogin/php-saml` 4.7 or later. Version 4.6 uses `robrichards/xmlseclibs` 4, which spends excessive CPU time on oversized RSA keys in a message ([GHSA-c6f7-963g-57x7](https://github.com/robrichards/xmlseclibs/security/advisories/GHSA-c6f7-963g-57x7)). Composer 2.9 and later refuses to install that version, so a new installation of the extension on PHP 8.2 failed.
+
 ## [13.1.1] - 2026-12-09
 
 ### Changed
