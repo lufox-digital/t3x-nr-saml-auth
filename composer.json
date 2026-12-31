@@ -36,12 +36,12 @@
         "source": "https://github.com/lufox-digital/t3x-nr-saml-auth"
     },
     "require": {
-        "php": "^8.2",
+        "php": "^8.3",
         "typo3/cms-backend": "^13.4 || ^14.3",
         "typo3/cms-core": "^13.4 || ^14.3",
         "typo3/cms-frontend": "^13.4 || ^14.3",
         "typo3/cms-extbase": "^13.4 || ^14.3",
-        "onelogin/php-saml": "^4.6",
+        "onelogin/php-saml": "^4.7",
         "typo3/cms-install": "^13.4 || ^14.3"
     },
     "require-dev": {

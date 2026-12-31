@@ -30,11 +30,11 @@ jobs:
     permissions:
       contents: read
     with:
-      # TYPO3 13.4 and 14.3 both require php ^8.2, so every cell of the
-      # matrix runs. The non-matrixed CGL and Rector jobs run on the first
-      # entry, the support floor.
+      # onelogin/php-saml 4.7 requires PHP 8.3, so the matrix starts there.
+      # TYPO3 13.4 and 14.3 run on every entry. The non-matrixed CGL and
+      # Rector jobs run on the first entry, the support floor.
       runner-pin-test-php: "8.4"
-      php-versions: '["8.2","8.3","8.4","8.5","8.6"]'
+      php-versions: '["8.3","8.4","8.5","8.6"]'
       typo3-versions: '["^13.4","^14.3"]'
       run-functional-tests: true
       # MariaDB compares usernames without regard to case, SQLite does not;

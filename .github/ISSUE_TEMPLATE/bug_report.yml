@@ -25,11 +25,11 @@ body:
       label: PHP Version
       description: Which PHP version are you using?
       options:
-        - "8.2"
         - "8.3"
         - "8.4"
         - "8.5"
         - "8.6"
+        - "8.2 (extension version 13.1 or older)"
         - "8.1 (extension version 12.x)"
     validations:
       required: true
