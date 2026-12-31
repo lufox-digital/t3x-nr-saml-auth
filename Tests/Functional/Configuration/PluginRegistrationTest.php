@@ -20,7 +20,7 @@ use TYPO3\TestingFramework\Core\Functional\FunctionalTestCase;
  */
 final class PluginRegistrationTest extends FunctionalTestCase
 {
-    private const PLUGIN_SIGNATURE = 'nrsamlauth_authentication';
+    private const string PLUGIN_SIGNATURE = 'nrsamlauth_authentication';
 
     protected array $testExtensionsToLoad = ['netresearch/nr-saml-auth'];
 
