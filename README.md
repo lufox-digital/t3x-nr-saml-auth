@@ -15,7 +15,7 @@
 | Version | TYPO3       | PHP        |
 |---------|-------------|------------|
 | 13.x    | 13.4, 14.3  | 8.3 - 8.6  |
-| 12.x    | 12.4, 13.4  | 8.1 - 8.6  |
+| 12.x    | 12.4, 13.4  | 8.3 - 8.6  |
 | 10.x    | 10.4, 11.5  | 7.4 - 8.1  |
 
 ## Installation
@@ -94,7 +94,7 @@ Version 13.x includes breaking changes:
 
 Version 12.x includes breaking changes:
 
-- **PHP 8.1+ required**: Upgrade your PHP version
+- **PHP 8.3+ required**: Upgrade your PHP version. Version 12.0 also names PHP 8.1 and 8.2, but current Composer versions refuse to install it there
 - **TYPO3 12.4+ required**: Upgrade your TYPO3 installation
 - **onelogin/php-saml 4.0**: Library upgraded with security improvements
 - **PSR-14 Events**: the handlers for TYPO3 core hooks were replaced with listeners for core PSR-14 events; the extension dispatches no events of its own

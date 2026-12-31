@@ -51,7 +51,8 @@ through TYPO3 13.4:
 1.  **Update PHP**: Ensure PHP 8.3 or higher is installed
 2.  **Update TYPO3 to 13.4 LTS**, still with extension 12.x, which supports
     TYPO3 13.4
-3.  **Update Extension**: Run ``composer require netresearch/nr-saml-auth:^13.0``
+3.  **Update Extension**: Run ``composer require netresearch/nr-saml-auth:^13.0 -W``;
+    ``-W`` lets Composer update ``onelogin/php-saml`` too
 4.  **Run the Upgrade Wizard**: Run ``vendor/bin/typo3 upgrade:run nrSamlAuth_pluginListTypeToCType``
     or use :guilabel:`Admin Tools > Upgrade > Upgrade Wizard`
 5.  **Clear Caches**: Clear all TYPO3 caches
@@ -66,7 +67,8 @@ Version 12.x includes breaking changes for TYPO3 12.4/13.4 compatibility.
 Requirements Changes
 --------------------
 
-*  **PHP 8.1+ required**: Upgrade your PHP version
+*  **PHP 8.3+ required**: Upgrade your PHP version. Version 12.0 also names
+   PHP 8.1 and 8.2, but current Composer versions refuse to install it there.
 *  **TYPO3 12.4+ required**: Upgrade your TYPO3 installation
 *  **onelogin/php-saml 4.0**: Library upgraded with security improvements
 
@@ -108,9 +110,9 @@ are required.
 Migration Steps
 ---------------
 
-1.  **Update PHP**: Ensure PHP 8.1 or higher is installed
+1.  **Update PHP**: Ensure PHP 8.3 or higher is installed
 2.  **Update TYPO3**: Upgrade to TYPO3 12.4 LTS or 13.4 LTS
-3.  **Update Extension**: Run ``composer update netresearch/nr-saml-auth``
+3.  **Update Extension**: Run ``composer update netresearch/nr-saml-auth -W``
 4.  **Clear Caches**: Clear all TYPO3 caches
 5.  **Test Authentication**: Verify SAML login still works
 
