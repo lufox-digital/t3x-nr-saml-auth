@@ -36,12 +36,12 @@
         "source": "https://github.com/netresearch/t3x-nr-saml-auth"
     },
     "require": {
-        "php": "^8.1",
+        "php": "^8.3",
         "typo3/cms-backend": "^12.4 || ^13.4",
         "typo3/cms-core": "^12.4 || ^13.4",
         "typo3/cms-frontend": "^12.4 || ^13.4",
         "typo3/cms-extbase": "^12.4 || ^13.4",
-        "onelogin/php-saml": "^4.6"
+        "onelogin/php-saml": "^4.7"
     },
     "require-dev": {
         "friendsofphp/php-cs-fixer": "^3.64",

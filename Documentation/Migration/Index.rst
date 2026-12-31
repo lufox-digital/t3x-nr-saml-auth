@@ -19,7 +19,7 @@ Version 12.x includes breaking changes for TYPO3 12.4/13.4 compatibility.
 Requirements Changes
 --------------------
 
-*  **PHP 8.1+ required**: Upgrade your PHP version
+*  **PHP 8.3+ required**: Upgrade your PHP version
 *  **TYPO3 12.4+ required**: Upgrade your TYPO3 installation
 *  **onelogin/php-saml 4.0**: Library upgraded with security improvements
 
@@ -66,7 +66,7 @@ are required.
 Migration Steps
 ---------------
 
-1.  **Update PHP**: Ensure PHP 8.1 or higher is installed
+1.  **Update PHP**: Ensure PHP 8.3 or higher is installed
 2.  **Update TYPO3**: Upgrade to TYPO3 12.4 LTS or 13.4 LTS
 3.  **Update Extension**: Run ``composer update netresearch/nr-saml-auth``
 4.  **Clear Caches**: Clear all TYPO3 caches
@@ -84,6 +84,6 @@ The extension maintains backward compatibility for:
 
 The following are NOT backward compatible:
 
-*  PHP 7.x support (requires 8.1+)
+*  PHP 7.x support (requires 8.3+)
 *  TYPO3 10.4/11.5 support (requires 12.4+)
 *  Legacy hook system (use PSR-14 events)
