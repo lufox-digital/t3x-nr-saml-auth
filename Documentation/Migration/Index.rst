@@ -68,7 +68,8 @@ Migration Steps
 
 1.  **Update PHP**: Ensure PHP 8.3 or higher is installed
 2.  **Update TYPO3**: Upgrade to TYPO3 12.4 LTS or 13.4 LTS
-3.  **Update Extension**: Run ``composer update netresearch/nr-saml-auth``
+3.  **Update Extension**: Run ``composer update netresearch/nr-saml-auth -W``;
+    ``-W`` lets Composer update ``onelogin/php-saml`` too
 4.  **Clear Caches**: Clear all TYPO3 caches
 5.  **Test Authentication**: Verify SAML login still works
 6.  **Update Custom Code**: Migrate any custom hooks to PSR-14 events
