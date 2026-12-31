@@ -9,13 +9,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [12.1.0] - 2026-12-31
+
 ### Security
 
 - The extension requires `onelogin/php-saml` 4.7 or later. Version 4.6 uses `robrichards/xmlseclibs` 4, which spends excessive CPU time on oversized RSA keys in a message ([GHSA-c6f7-963g-57x7](https://github.com/robrichards/xmlseclibs/security/advisories/GHSA-c6f7-963g-57x7)). Composer 2.9 and later refuses to install that version, so a new installation of the extension on PHP 8.1 and 8.2 failed.
 
 ### Removed
 
-- Support for PHP 8.1 and 8.2, because `onelogin/php-saml` 4.7 requires PHP 8.3. Update PHP first, then the extension.
+- Support for PHP 8.1 and 8.2, because `onelogin/php-saml` 4.7 requires PHP 8.3. Update PHP first, then run `composer update netresearch/nr-saml-auth -W`. Without `-W` Composer does not touch the locked `onelogin/php-saml` 4.6, so the installed version of the extension stays and Composer reports no error.
 
 ### Changed
 
