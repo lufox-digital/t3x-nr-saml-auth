@@ -22,11 +22,8 @@ return static function (RectorConfig $rectorConfig) use ($configure): void {
         'typo3' => 12,
     ]);
 
-    // composer.json requires php ^8.1 and CI runs a PHP 8.1 cell, but the
-    // factory's `php` option starts at 8.2. Lowering phpVersion() after the
-    // factory keeps Rector from emitting 8.2-only syntax (ReadOnlyClassRector
-    // turns the event listeners into `final readonly class`, a parse error
-    // on 8.1).
+    // This branch gets fixes only. The PHP 8.1 syntax level keeps Rector from
+    // rewriting code that a fix does not touch.
     $rectorConfig->phpVersion(PhpVersion::PHP_81);
 
     $rectorConfig->skip([

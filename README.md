@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/netresearch/t3x-nr-saml-auth/actions/workflows/ci.yml/badge.svg)](https://github.com/netresearch/t3x-nr-saml-auth/actions/workflows/ci.yml)
 [![TYPO3](https://img.shields.io/badge/TYPO3-12.4%20|%2013.4-orange.svg)](https://typo3.org/)
-[![PHP](https://img.shields.io/badge/PHP-8.1%20--%208.6-blue.svg)](https://www.php.net/)
+[![PHP](https://img.shields.io/badge/PHP-8.3%20--%208.6-blue.svg)](https://www.php.net/)
 [![PHPStan](https://img.shields.io/badge/PHPStan-level%208-brightgreen.svg)](https://phpstan.org/)
 [![License](https://img.shields.io/badge/license-GPL--2.0--or--later-blue.svg)](LICENSE)
 
@@ -14,7 +14,7 @@
 
 | Version | TYPO3       | PHP        |
 |---------|-------------|------------|
-| 12.x    | 12.4, 13.4  | 8.1 - 8.6  |
+| 12.x    | 12.4, 13.4  | 8.3 - 8.6  |
 | 10.x    | 10.4, 11.5  | 7.4 - 8.1  |
 
 ## Installation
@@ -86,7 +86,7 @@ Access SAML metadata via the **Admin Tools > SAML Auth** backend module to confi
 
 Version 12.x includes breaking changes:
 
-- **PHP 8.1+ required**: Upgrade your PHP version
+- **PHP 8.3+ required**: Upgrade your PHP version
 - **TYPO3 12.4+ required**: Upgrade your TYPO3 installation
 - **onelogin/php-saml 4.0**: Library upgraded with security improvements
 - **PSR-14 Events**: Legacy hooks replaced with modern event system
