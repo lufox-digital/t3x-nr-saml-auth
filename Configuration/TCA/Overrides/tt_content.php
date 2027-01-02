@@ -11,7 +11,7 @@ use TYPO3\CMS\Core\Information\Typo3Version;
 use TYPO3\CMS\Core\Utility\ExtensionManagementUtility;
 use TYPO3\CMS\Extbase\Utility\ExtensionUtility;
 
-defined('TYPO3') || exit;
+defined('TYPO3') || exit();
 
 (static function (): void {
     // The plugin is a content element of its own (CType), the only plugin

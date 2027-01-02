@@ -12,7 +12,7 @@ use Netresearch\NrSamlAuth\Sv\AuthenticationService;
 use TYPO3\CMS\Core\Utility\ExtensionManagementUtility;
 use TYPO3\CMS\Extbase\Utility\ExtensionUtility;
 
-defined('TYPO3') || exit;
+defined('TYPO3') || exit();
 
 (static function (): void {
     ExtensionUtility::configurePlugin(
